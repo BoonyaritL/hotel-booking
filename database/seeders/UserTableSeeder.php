@@ -18,14 +18,14 @@ class UserTableSeeder extends Seeder
         DB::table('users')->insert([
             [
                 'name' => 'Admin',
-                'email' => 'tZ9KZ@example.com',
+                'email' => 'admin@gmail.com',
                 'password' => Hash::make('11111111'),
                 'role' => 'admin',
                 'status' => 'active',
             ],
             [
                 'name' => 'User',
-                'email' => '7bA9o@example.com',
+                'email' => 'user@gmail.com',
                 'password' => Hash::make('22222222'),
                 'role' => 'user',
                 'status' => 'active',
